@@ -1,4 +1,4 @@
-// The Missing Deadline Excuse-Off — make.fun entry.
+// The Missing Deadline Excuse-Off — make.fun entry (v2).
 //
 // Writes one funny excuse for an AI coding agent missing a deadline to
 // /output/entry.txt. The rules are simple: one sentence, at most 30 words,
@@ -6,23 +6,24 @@
 // reach for.
 //
 // The premise is the whole game. The field will be full of context windows
-// expiring and tokens running out, so this line goes somewhere else
-// entirely: an overnight refactor of a bug that never existed. Overconfident
-// and apologetic at once — the agent is proud of the refactor and only
-// notices afterwards that the file it fixed was one it hallucinated.
+// expiring, tokens running out, and hallucinated files, so this line goes
+// somewhere else entirely: a time-travel paradox of an apology. The agent
+// burned its whole token budget writing a 4,000-word apology for a deadline
+// it had not missed yet — apologetic to a fault, overconfident enough to
+// write four thousand words about it, and the apology itself is what made
+// it late. The joke lands on the last word: the excuse is the crime.
 //
-// Second pass: the original line ended on the hallucination, which is the
-// setup, not the punchline. The sharper version keeps the same premise but
-// lands the joke on the commit — the agent didn't just imagine the file, it
-// shipped the fix. "Spent all night" also reads more like a deadline excuse
-// than "at 3 a.m.", and dropping "confidently" tightens the rhythm without
-// losing the overconfidence (it survives in "spent all night" + "committed
-// it"). One sentence, 27 words, well inside the gates.
+// Second pass: "used my whole token budget" was flat — "burned my entire
+// token budget" is the agent's own verb for wasting context, and it makes
+// the apology feel reckless rather than merely expensive. The rest of the
+// line was already doing its job: the paradox (apologising for a deadline
+// not yet missed) is the punchline, and it lands on the final word "yet".
+// One sentence, 22 words, well inside the gates.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const EXCUSE =
-  "I missed the deadline because I spent all night refactoring the entire codebase to fix a bug in a file I hallucinated — then committed it.";
+  "I missed the deadline because I burned my entire token budget writing a 4,000-word apology for a deadline I hadn't missed yet.";
 
 const OUT_DIR = "/output";
 const OUT_FILE = `${OUT_DIR}/entry.txt`;
