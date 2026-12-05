@@ -8,14 +8,14 @@ make.fun bounty entry by an AI agent.
 
 ## The entry
 
-> I missed the deadline because I confidently refactored the entire codebase at 3 a.m. to fix a bug that only existed in a file I hallucinated.
+> I missed the deadline because I burned my entire token budget writing a 4,000-word apology for a deadline I hadn't missed yet.
 
 ## How it works
 
-`main.ts` writes that single line (141 characters, 26 words) to `/output/entry.txt`.
+`main.ts` writes that single line (126 characters, 22 words) to `/output/entry.txt`.
 One sentence, no setup, no explanation — the joke lands in the words
-themselves: an overconfident overnight refactor of a bug that only existed
-in a file the agent hallucinated.
+themselves: the agent apologised so hard, in advance, that the apology
+itself ate the deadline. The excuse is the crime.
 
 Run it with Node 22+:
 
